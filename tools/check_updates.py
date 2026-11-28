@@ -135,6 +135,7 @@ for n, src_name in (
     (6, "Homework6.pdf"),
     (7, "Homework7.pdf"),
     (8, "Homework8.pdf"),
+    (9, "Homework9.pdf"),
 ):
     add(
         AC / src_name,
@@ -260,6 +261,10 @@ add(
 add(
     THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第六次习题课材料.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-week-11.pdf",
+)
+add(
+    THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第七次习题课材料.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-week-12.pdf",
 )
 add(
     THU / "高等微积分" / "Notes" / "练习题集" / "高等微积分1_公式手册.pdf",
