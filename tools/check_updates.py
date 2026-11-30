@@ -110,6 +110,10 @@ add(
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "homework-9.pdf",
 )
 add(
+    THU / "线性代数" / "Lecture 9" / "Homework_Linear_Algebra_9.pdf",
+    ROOT / "static" / "private" / "notes" / "linear-algebra" / "homework-9-solution.pdf",
+)
+add(
     THU / "线性代数" / "Lecture 5" / "tutorial_session_3_supplementary.pdf",
     ROOT / "static" / "private" / "notes" / "linear-algebra" / "tutorial-3-solution.pdf",
 )
@@ -383,6 +387,10 @@ add(
 add(
     THU / "算法设计" / "Homework" / "Homework8" / "Homework_Algorithm_Design_8.pdf",
     ROOT / "static" / "private" / "notes" / "algorithm-design" / "homework-8-solution.pdf",
+)
+add(
+    THU / "算法设计" / "Homework" / "Homework9" / "hw9.pdf",
+    ROOT / "static" / "files" / "notes" / "algorithm-design" / "homework-9.pdf",
 )
 
 # 算法设计：历年期中试题
