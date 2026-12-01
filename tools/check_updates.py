@@ -392,6 +392,10 @@ add(
     THU / "算法设计" / "Homework" / "Homework9" / "hw9.pdf",
     ROOT / "static" / "files" / "notes" / "algorithm-design" / "homework-9.pdf",
 )
+add(
+    THU / "算法设计" / "Homework" / "Homework9" / "Homework_Algorithm_Design_9.pdf",
+    ROOT / "static" / "private" / "notes" / "algorithm-design" / "homework-9-solution.pdf",
+)
 
 # 算法设计：历年期中试题
 for year in (2023, 2024, 2025):
