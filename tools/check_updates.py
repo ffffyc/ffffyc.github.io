@@ -165,7 +165,7 @@ add(
 )
 
 # 高微：七周笔记 + 全部课堂记录
-for n in range(1, 12):
+for n in range(1, 13):
     add(
         THU / "高等微积分" / "Notes" / f"高等微积分1_第{n}周笔记.pdf",
         ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / f"note-week-{n}.pdf",
@@ -191,6 +191,7 @@ for month, day in (
     (11, 20),
     (11, 25),
     (11, 27),
+    (12, 2),
 ):
     add(
         THU / "高等微积分" / "Records" / f"2026年{month}月{day}日高微记录.pdf",
@@ -296,7 +297,7 @@ add(
 )
 
 # 计入门：课件与作业
-for week in (1, 2, 3, 5, 6, 7, 8, 9, 10, 11):
+for week in (1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12):
     for src in sorted((THU / "计算机入门" / f"Week{week}").glob("week??-prof-*.pdf")):
         add(src, ROOT / "static" / "files" / "notes" / "introduction-to-cs" / f"slide-week-{week}.pdf")
 
@@ -350,6 +351,7 @@ for src, dst in (
     ("Week8/week08-office-hour.pdf", "tutorial-week-8.pdf"),
     ("Week9/week09-office-hour.pdf", "tutorial-week-9.pdf"),
     ("Week11/week-11-office-hour.pdf", "tutorial-week-11.pdf"),
+    ("Week12/academic_figures.pdf", "tutorial-week-12.pdf"),
     ("Week10/TA_lecture_w10_release.pdf", "tutorial-week-10.pdf"),
 ):
     add(THU / "计算机入门" / src, ICS / dst)

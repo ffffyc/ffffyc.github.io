@@ -226,6 +226,13 @@ def as_date(value) -> date:
         return value.date()
     if isinstance(value, date):
         return value
+    if isinstance(value, str):
+        text = value.strip()
+        for fmt in ("%Y-%m-%d", "%Y/%m/%d"):
+            try:
+                return datetime.strptime(text, fmt).date()
+            except ValueError:
+                continue
     return date.min
 
 
