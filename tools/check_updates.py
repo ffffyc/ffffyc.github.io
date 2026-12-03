@@ -236,6 +236,10 @@ add(
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-11-slides.pdf",
 )
 add(
+    THU / "高等微积分" / "习题课" / "高等微积分-第12周习题课.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-12-slides.pdf",
+)
+add(
     THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第二次习题课材料参考解答.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-2-solution.pdf",
 )
@@ -295,6 +299,10 @@ add(
     THU / "高等微积分" / "微积分1练习册-题目.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "workbook-problems.pdf",
 )
+add(
+    THU / "高等微积分" / "高等微积分剩余内容讲义.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "remaining-notes.pdf",
+)
 
 # 计入门：课件与作业
 for week in (1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12):
@@ -316,6 +324,7 @@ for week, src, dst in (
     (9, "Intro2CS_HW8_Week09.pdf", "homework-8.pdf"),
     (10, "Intro2CS_HW9_Week10.pdf", "homework-9.pdf"),
     (11, "intro2cs-hw-10.pdf", "homework-10.pdf"),
+    (12, "Intro2CS_HW11_Week12.pdf", "homework-11.pdf"),
 ):
     add(CS / f"Week{week}" / src, ICS / dst)
 # 官方答案（公开）
