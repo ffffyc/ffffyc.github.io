@@ -114,6 +114,10 @@ add(
     ROOT / "static" / "private" / "notes" / "linear-algebra" / "homework-9-solution.pdf",
 )
 add(
+    THU / "线性代数" / "Lecture 10" / "Linear_Algebra_Homework10.pdf",
+    ROOT / "static" / "files" / "notes" / "linear-algebra" / "homework-10.pdf",
+)
+add(
     THU / "线性代数" / "Lecture 5" / "tutorial_session_3_supplementary.pdf",
     ROOT / "static" / "private" / "notes" / "linear-algebra" / "tutorial-3-solution.pdf",
 )
@@ -124,8 +128,8 @@ add(
 
 # 高微：作业题面（《高等微积分1》第N次作业，公开）与自己写的解答（HomeworkN，加密）
 AC = THU / "高等微积分" / "Homeworks"
-CN_NUM = ["一", "二", "三", "四", "五", "六", "七", "八", "九"]
-for n in range(1, 10):
+CN_NUM = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"]
+for n in range(1, 11):
     add(
         AC / f"《高等微积分1》第{CN_NUM[n - 1]}次作业.pdf",
         ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / f"homework-{n}.pdf",
