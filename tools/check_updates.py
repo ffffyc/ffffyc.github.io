@@ -192,6 +192,7 @@ for month, day in (
     (11, 25),
     (11, 27),
     (12, 2),
+    (12, 4),
 ):
     add(
         THU / "高等微积分" / "Records" / f"2026年{month}月{day}日高微记录.pdf",
@@ -300,8 +301,8 @@ add(
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "workbook-problems.pdf",
 )
 add(
-    THU / "高等微积分" / "《高等微积分1》续讲义.pdf",
-    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "remaining-notes.pdf",
+    THU / "高等微积分" / "2026年秋季微积分1讲课记录.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "lecture-records.pdf",
 )
 
 # 计入门：课件与作业
