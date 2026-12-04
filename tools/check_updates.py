@@ -21,8 +21,8 @@ def add(src: Path, dst: Path) -> None:
     PAIRS.append((src, dst))
 
 
-# 线代：第 1–9 讲中英笔记
-for n in range(1, 10):
+# 线代：第 1–10 讲中英笔记
+for n in range(1, 11):
     for lang, suffix in (("zh", "cn"), ("en", "en")):
         add(
             THU / "线性代数" / "Notes" / f"Lecture{n}_notes_{lang}.pdf",
@@ -300,7 +300,7 @@ add(
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "workbook-problems.pdf",
 )
 add(
-    THU / "高等微积分" / "高等微积分剩余内容讲义.pdf",
+    THU / "高等微积分" / "《高等微积分1》续讲义.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "remaining-notes.pdf",
 )
 
