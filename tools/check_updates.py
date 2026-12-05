@@ -118,6 +118,10 @@ add(
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "homework-10.pdf",
 )
 add(
+    THU / "线性代数" / "Lecture 10" / "Homework_Linear_Algebra_10.pdf",
+    ROOT / "static" / "private" / "notes" / "linear-algebra" / "homework-10-solution.pdf",
+)
+add(
     THU / "线性代数" / "Lecture 5" / "tutorial_session_3_supplementary.pdf",
     ROOT / "static" / "private" / "notes" / "linear-algebra" / "tutorial-3-solution.pdf",
 )
@@ -154,6 +158,10 @@ for n, src_name in (
 add(
     THU / "高等微积分" / "样卷试题合集.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "sample-exams.pdf",
+)
+add(
+    THU / "高等微积分" / "高等微积分1期末五套样卷.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "final-samples.pdf",
 )
 add(
     THU / "高等微积分" / "样卷参考解答合集.pdf",
@@ -279,6 +287,14 @@ add(
 add(
     THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第七次习题课材料.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-week-12.pdf",
+)
+add(
+    THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第七次习题课材料参考解答.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-12-solution.pdf",
+)
+add(
+    THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第八次习题课材料.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-week-13.pdf",
 )
 add(
     THU / "高等微积分" / "Notes" / "练习题集" / "高等微积分1_公式手册.pdf",
