@@ -322,6 +322,10 @@ add(
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "workbook-problems.pdf",
 )
 add(
+    THU / "高等微积分" / "微积分1练习册-参考解答.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "workbook-solutions.pdf",
+)
+add(
     THU / "高等微积分" / "2026年秋季微积分1讲课记录.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "lecture-records.pdf",
 )
@@ -369,6 +373,7 @@ for week, src, dst in (
     (9, "Homework_Intro2cs_8.pdf", "homework-8-solution.pdf"),
     (10, "Homework_Intro2cs_9.pdf", "homework-9-solution.pdf"),
     (11, "Homework_Intro2cs_10.pdf", "homework-10-solution.pdf"),
+    (12, "Homework_Intro2cs_11.pdf", "homework-11-solution.pdf"),
 ):
     add(CS / f"Week{week}" / src, ICS_PRIVATE / dst)
 
@@ -424,6 +429,10 @@ add(
 add(
     THU / "算法设计" / "Homework" / "Homework9" / "hw9.pdf",
     ROOT / "static" / "files" / "notes" / "algorithm-design" / "homework-9.pdf",
+)
+add(
+    THU / "算法设计" / "Homework" / "Homework10" / "hw10.pdf",
+    ROOT / "static" / "files" / "notes" / "algorithm-design" / "homework-10.pdf",
 )
 add(
     THU / "算法设计" / "Homework" / "Homework9" / "Homework_Algorithm_Design_9.pdf",
