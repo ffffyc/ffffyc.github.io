@@ -148,6 +148,7 @@ for n, src_name in (
     (7, "Homework7.pdf"),
     (8, "Homework8.pdf"),
     (9, "Homework9.pdf"),
+    (10, "Homework10.pdf"),
 ):
     add(
         AC / src_name,
