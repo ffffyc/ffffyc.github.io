@@ -9,4 +9,5 @@
 8: '—'
 9: '行列式的性质 (properties of determinants)、对角化：特征值与特征向量 (diagonalization: eigenvectors and eigenvalues)、可对角化与判别 (diagonalizability and its test)'
 10: '微分方程 (differential equation)、直和 (direct sum)、不变子空间 (invariant subspace) 与 Cayley–Hamilton 定理'
-11: '内积空间 (inner product space)、Gram–Schmidt 正交化 (Gram–Schmidt orthogonalization)、正交补 (orthogonal complements) 与伴随算子 (the adjoint of a linear operator)'
+11: '内积空间 (inner product space)、Gram–Schmidt 正交化 (Gram–Schmidt orthogonalization) 与正交补 (orthogonal complements)'
+12: '伴随算子 (the adjoint of a linear operator)、最小二乘逼近 (least squares approximation)、最小解 (minimum solutions) 与正规算子、自伴随算子 (normal and self-adjoint operators)'
