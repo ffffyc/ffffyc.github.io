@@ -21,8 +21,8 @@ def add(src: Path, dst: Path) -> None:
     PAIRS.append((src, dst))
 
 
-# 线代：第 1–10 讲中英笔记
-for n in range(1, 11):
+# 线代：第 1–11 讲中英笔记
+for n in range(1, 12):
     for lang, suffix in (("zh", "cn"), ("en", "en")):
         add(
             THU / "线性代数" / "Notes" / f"Lecture{n}_notes_{lang}.pdf",
@@ -177,8 +177,8 @@ add(
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "midterm-2025-a-solution.pdf",
 )
 
-# 高微：七周笔记 + 全部课堂记录
-for n in range(1, 13):
+# 高微：周笔记 + 全部课堂记录
+for n in range(1, 14):
     add(
         THU / "高等微积分" / "Notes" / f"高等微积分1_第{n}周笔记.pdf",
         ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / f"note-week-{n}.pdf",
@@ -206,6 +206,7 @@ for month, day in (
     (11, 27),
     (12, 2),
     (12, 4),
+    (12, 9),
 ):
     add(
         THU / "高等微积分" / "Records" / f"2026年{month}月{day}日高微记录.pdf",
@@ -331,7 +332,7 @@ add(
 )
 
 # 计入门：课件与作业
-for week in (1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12):
+for week in (1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13):
     for src in sorted((THU / "计算机入门" / f"Week{week}").glob("week??-prof-*.pdf")):
         add(src, ROOT / "static" / "files" / "notes" / "introduction-to-cs" / f"slide-week-{week}.pdf")
 
