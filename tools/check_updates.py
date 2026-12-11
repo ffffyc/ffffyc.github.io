@@ -63,6 +63,12 @@ for year in (2023, 2025):
         THU / "线性代数" / f"midterm{year}.pdf",
         ROOT / "static" / "files" / "notes" / "linear-algebra" / f"midterm-{year}.pdf",
     )
+# 线代：历年期末试题
+for year in (2022, 2023, 2024):
+    add(
+        THU / "线性代数" / f"final{year}.pdf",
+        ROOT / "static" / "files" / "notes" / "linear-algebra" / f"final-{year}.pdf",
+    )
 add(
     THU / "线性代数" / "linear_algebra-midterm_review.pdf",
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "midterm-review.pdf",
@@ -207,6 +213,7 @@ for month, day in (
     (12, 2),
     (12, 4),
     (12, 9),
+    (12, 11),
 ):
     add(
         THU / "高等微积分" / "Records" / f"2026年{month}月{day}日高微记录.pdf",
@@ -469,6 +476,11 @@ add(
     THU / "算法设计" / "Midterm_Exam_Questions_English.pdf",
     ROOT / "static" / "files" / "notes" / "algorithm-design" / "midterm-2026.pdf",
 )
+for year in (2023, 2024, 2025):
+    add(
+        THU / "算法设计" / f"final{year}.pdf",
+        ROOT / "static" / "files" / "notes" / "algorithm-design" / f"final-{year}.pdf",
+    )
 
 
 # 课程安排相关文件
