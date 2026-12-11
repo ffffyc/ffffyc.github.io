@@ -27,6 +27,15 @@ resources:
 - group: 试题
   title: 2025 年期中试题
   file: files/notes/linear-algebra/midterm-2025.pdf
+- group: 试题
+  title: 2022 年期末试题
+  file: files/notes/linear-algebra/final-2022.pdf
+- group: 试题
+  title: 2023 年期末试题
+  file: files/notes/linear-algebra/final-2023.pdf
+- group: 试题
+  title: 2024 年期末试题
+  file: files/notes/linear-algebra/final-2024.pdf
 - group: 复习材料
   title: 期中复习讲义（YiChen Sun / Haokun Zhao）
   file: files/notes/linear-algebra/midterm-review.pdf
