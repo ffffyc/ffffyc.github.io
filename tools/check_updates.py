@@ -360,6 +360,7 @@ for week, src, dst in (
     (2, "Intro2CS_HW2_Answer.pdf", "homework-2-answer.pdf"),
     (3, "intro2cs-hw3-sol.pdf", "homework-3-answer.pdf"),
     (5, "Intro2CS_HW4_Answer.pdf", "homework-4-answer.pdf"),
+    (6, "Intro_to_CS_HW_5_Answer.pdf", "homework-5-answer.pdf"),
 ):
     add(CS / f"Week{week}" / src, ICS / dst)
 # 自己写的解答（加密）
