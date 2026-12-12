@@ -314,6 +314,14 @@ add(
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-week-13.pdf",
 )
 add(
+    THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第八次习题课材料参考解答.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-13-solution.pdf",
+)
+add(
+    THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第九次习题课材料.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-week-14.pdf",
+)
+add(
     THU / "高等微积分" / "Notes" / "练习题集" / "高等微积分1_公式手册.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "formula-handbook.pdf",
 )
@@ -332,6 +340,10 @@ add(
 add(
     THU / "高等微积分" / "《微积分1》期中总结.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "midterm-summary.pdf",
+)
+add(
+    THU / "高等微积分" / "《微积分1》课程内容总结.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "course-summary.pdf",
 )
 add(
     THU / "高等微积分" / "微积分1练习册-题目.pdf",
