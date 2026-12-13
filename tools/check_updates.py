@@ -132,6 +132,10 @@ add(
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "homework-11.pdf",
 )
 add(
+    THU / "线性代数" / "Lecture 11" / "Homework_Linear_Algebra_11.pdf",
+    ROOT / "static" / "private" / "notes" / "linear-algebra" / "homework-11-solution.pdf",
+)
+add(
     THU / "线性代数" / "Lecture 5" / "tutorial_session_3_supplementary.pdf",
     ROOT / "static" / "private" / "notes" / "linear-algebra" / "tutorial-3-solution.pdf",
 )
@@ -389,6 +393,7 @@ for week, src, dst in (
     (3, "intro2cs-hw3-sol.pdf", "homework-3-answer.pdf"),
     (5, "Intro2CS_HW4_Answer.pdf", "homework-4-answer.pdf"),
     (6, "Intro_to_CS_HW_5_Answer.pdf", "homework-5-answer.pdf"),
+    (8, "Intro_to_CS_HW_7_Answer.pdf", "homework-7-answer.pdf"),
 ):
     add(CS / f"Week{week}" / src, ICS / dst)
 # 自己写的解答（加密）
