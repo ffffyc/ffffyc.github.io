@@ -409,6 +409,7 @@ for week, src, dst in (
     (10, "Homework_Intro2cs_9.pdf", "homework-9-solution.pdf"),
     (11, "Homework_Intro2cs_10.pdf", "homework-10-solution.pdf"),
     (12, "Homework_Intro2cs_11.pdf", "homework-11-solution.pdf"),
+    (13, "Homework_Intro2cs_12.pdf", "homework-12-solution.pdf"),
 ):
     add(CS / f"Week{week}" / src, ICS_PRIVATE / dst)
 
@@ -424,6 +425,7 @@ for src, dst in (
     ("Week11/week-11-office-hour.pdf", "tutorial-week-11.pdf"),
     ("Week12/academic_figures.pdf", "tutorial-week-12.pdf"),
     ("Week13/intro2cs_academic_posters.pdf", "tutorial-week-13.pdf"),
+    ("Week14/weeks14-15-office-hour.pdf", "tutorial-week-14.pdf"),
     ("Week10/TA_lecture_w10_release.pdf", "tutorial-week-10.pdf"),
 ):
     add(THU / "计算机入门" / src, ICS / dst)
@@ -469,6 +471,10 @@ add(
 add(
     THU / "算法设计" / "Homework" / "Homework10" / "hw10.pdf",
     ROOT / "static" / "files" / "notes" / "algorithm-design" / "homework-10.pdf",
+)
+add(
+    THU / "算法设计" / "Homework" / "Homework11" / "hw11.pdf",
+    ROOT / "static" / "files" / "notes" / "algorithm-design" / "homework-11.pdf",
 )
 add(
     THU / "算法设计" / "Homework" / "Homework10" / "Homework_Algorithm_Design_10.pdf",
