@@ -163,6 +163,7 @@ for n, src_name in (
     (8, "Homework8.pdf"),
     (9, "Homework9.pdf"),
     (10, "Homework10.pdf"),
+    (11, "Homework11.pdf"),
 ):
     add(
         AC / src_name,
@@ -192,7 +193,7 @@ add(
 )
 
 # 高微：周笔记 + 全部课堂记录
-for n in range(1, 14):
+for n in range(1, 15):
     add(
         THU / "高等微积分" / "Notes" / f"高等微积分1_第{n}周笔记.pdf",
         ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / f"note-week-{n}.pdf",
@@ -222,6 +223,7 @@ for month, day in (
     (12, 4),
     (12, 9),
     (12, 11),
+    (12, 16),
 ):
     add(
         THU / "高等微积分" / "Records" / f"2026年{month}月{day}日高微记录.pdf",
@@ -363,7 +365,7 @@ add(
 )
 
 # 计入门：课件与作业
-for week in (1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13):
+for week in (1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14):
     for src in sorted((THU / "计算机入门" / f"Week{week}").glob("week??-prof-*.pdf")):
         add(src, ROOT / "static" / "files" / "notes" / "introduction-to-cs" / f"slide-week-{week}.pdf")
 
@@ -479,6 +481,10 @@ add(
 add(
     THU / "算法设计" / "Homework" / "Homework10" / "Homework_Algorithm_Design_10.pdf",
     ROOT / "static" / "private" / "notes" / "algorithm-design" / "homework-10-solution.pdf",
+)
+add(
+    THU / "算法设计" / "Homework" / "Homework11" / "Homework_Algorithm_Design_11.pdf",
+    ROOT / "static" / "private" / "notes" / "algorithm-design" / "homework-11-solution.pdf",
 )
 add(
     THU / "算法设计" / "Homework" / "Homework9" / "Homework_Algorithm_Design_9.pdf",
