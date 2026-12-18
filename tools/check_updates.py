@@ -21,8 +21,8 @@ def add(src: Path, dst: Path) -> None:
     PAIRS.append((src, dst))
 
 
-# 线代：第 1–11 讲中英笔记
-for n in range(1, 12):
+# 线代：第 1–12 讲中英笔记
+for n in range(1, 13):
     for lang, suffix in (("zh", "cn"), ("en", "en")):
         add(
             THU / "线性代数" / "Notes" / f"Lecture{n}_notes_{lang}.pdf",
@@ -390,6 +390,7 @@ for week, src, dst in (
     (11, "intro2cs-hw-10.pdf", "homework-10.pdf"),
     (12, "Intro2CS_HW11_Week12.pdf", "homework-11.pdf"),
     (13, "Intro2CS_HW_Week13.pdf", "homework-12.pdf"),
+    (14, "Intro_to_CS_HW_Week_13.pdf", "homework-13.pdf"),
 ):
     add(CS / f"Week{week}" / src, ICS / dst)
 # 官方答案（公开）
