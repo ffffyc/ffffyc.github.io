@@ -132,6 +132,10 @@ add(
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "homework-11.pdf",
 )
 add(
+    THU / "线性代数" / "Lecture 12" / "Linear_Algebra_Homework12.pdf",
+    ROOT / "static" / "files" / "notes" / "linear-algebra" / "homework-12.pdf",
+)
+add(
     THU / "线性代数" / "Lecture 11" / "Homework_Linear_Algebra_11.pdf",
     ROOT / "static" / "private" / "notes" / "linear-algebra" / "homework-11-solution.pdf",
 )
@@ -224,6 +228,7 @@ for month, day in (
     (12, 9),
     (12, 11),
     (12, 16),
+    (12, 18),
 ):
     add(
         THU / "高等微积分" / "Records" / f"2026年{month}月{day}日高微记录.pdf",
