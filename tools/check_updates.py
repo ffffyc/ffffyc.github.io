@@ -73,6 +73,14 @@ add(
     THU / "线性代数" / "linear_algebra-midterm_review.pdf",
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "midterm-review.pdf",
 )
+add(
+    THU / "线性代数" / "Lecture 12" / "ComputationTypes_zh.pdf",
+    ROOT / "static" / "files" / "notes" / "linear-algebra" / "computation-types.pdf",
+)
+add(
+    THU / "线性代数" / "Notes" / "ExamComputationTypes_zh.pdf",
+    ROOT / "static" / "files" / "notes" / "linear-algebra" / "exam-computation-types.pdf",
+)
 
 # 线代第二次习题课
 add(
@@ -335,6 +343,14 @@ add(
 add(
     THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第九次习题课材料.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-week-14.pdf",
+)
+add(
+    THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第九次习题课材料参考解答.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-14-solution.pdf",
+)
+add(
+    THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第十次习题课材料.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-week-15.pdf",
 )
 add(
     THU / "高等微积分" / "Notes" / "练习题集" / "高等微积分1_公式手册.pdf",
