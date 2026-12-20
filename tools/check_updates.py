@@ -73,14 +73,6 @@ add(
     THU / "线性代数" / "linear_algebra-midterm_review.pdf",
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "midterm-review.pdf",
 )
-add(
-    THU / "线性代数" / "Lecture 12" / "ComputationTypes_zh.pdf",
-    ROOT / "static" / "files" / "notes" / "linear-algebra" / "computation-types.pdf",
-)
-add(
-    THU / "线性代数" / "Notes" / "ExamComputationTypes_zh.pdf",
-    ROOT / "static" / "files" / "notes" / "linear-algebra" / "exam-computation-types.pdf",
-)
 
 # 线代第二次习题课
 add(
@@ -563,7 +555,7 @@ add(
 )
 
 # 目录扫描：最近几天改过、又不在上面的映射里的素材，说明是还没收录的新文件。
-IGNORED_NAMES = {"算法设计_期中笔记_A4.pdf", "cs_2024_lhz.pdf", "Final_Project_Proposal.pdf"}
+IGNORED_NAMES = {"算法设计_期中笔记_A4.pdf", "cs_2024_lhz.pdf", "Final_Project_Proposal.pdf", "ComputationTypes_zh.pdf", "ExamComputationTypes_zh.pdf"}
 RECENT_DAYS = 3
 _cutoff = time.time() - RECENT_DAYS * 86400
 _known = {str(src) for src, _ in PAIRS}
