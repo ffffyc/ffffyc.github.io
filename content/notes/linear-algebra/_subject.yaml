@@ -39,3 +39,9 @@ resources:
 - group: 复习材料
   title: 期中复习讲义（YiChen Sun / Haokun Zhao）
   file: files/notes/linear-algebra/midterm-review.pdf
+- group: 复习材料
+  title: 计算题型汇总（第 1–12 讲）
+  file: files/notes/linear-algebra/computation-types.pdf
+- group: 复习材料
+  title: 计算题型汇总：作业与历年真题
+  file: files/notes/linear-algebra/exam-computation-types.pdf
