@@ -21,8 +21,8 @@ def add(src: Path, dst: Path) -> None:
     PAIRS.append((src, dst))
 
 
-# 线代：第 1–12 讲中英笔记
-for n in range(1, 13):
+# 线代：第 1–13 讲中英笔记
+for n in range(1, 14):
     for lang, suffix in (("zh", "cn"), ("en", "en")):
         add(
             THU / "线性代数" / "Notes" / f"Lecture{n}_notes_{lang}.pdf",
@@ -138,6 +138,10 @@ add(
 add(
     THU / "线性代数" / "Lecture 11" / "Homework_Linear_Algebra_11.pdf",
     ROOT / "static" / "private" / "notes" / "linear-algebra" / "homework-11-solution.pdf",
+)
+add(
+    THU / "线性代数" / "Lecture 12" / "Homework_Linear_Algebra_12.pdf",
+    ROOT / "static" / "private" / "notes" / "linear-algebra" / "homework-12-solution.pdf",
 )
 add(
     THU / "线性代数" / "Lecture 5" / "tutorial_session_3_supplementary.pdf",
