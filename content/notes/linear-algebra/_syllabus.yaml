@@ -12,3 +12,4 @@
 11: '内积空间 (inner product space)、Gram–Schmidt 正交化 (Gram–Schmidt orthogonalization) 与正交补 (orthogonal complements)'
 12: '伴随算子 (the adjoint of a linear operator)、最小二乘逼近 (least squares approximation)、最小解 (minimum solutions) 与正规算子、自伴随算子 (normal and self-adjoint operators)'
 13: '酉算子与正交算子及其矩阵 (unitary and orthogonal operators and their matrices)、正交投影 (orthogonal projections) 与谱定理 (the spectral theorem)'
+14: '奇异值分解 (singular value decomposition)、双线性型 (bilinear form) 与合同、对称矩阵的对角化、二次型 (quadratic form) 与惯性定理 (Sylvester''s law of inertia)'
