@@ -501,6 +501,10 @@ add(
     ROOT / "static" / "files" / "notes" / "algorithm-design" / "homework-11.pdf",
 )
 add(
+    THU / "算法设计" / "Homework" / "Homework12" / "hw12.pdf",
+    ROOT / "static" / "files" / "notes" / "algorithm-design" / "homework-12.pdf",
+)
+add(
     THU / "算法设计" / "Homework" / "Homework10" / "Homework_Algorithm_Design_10.pdf",
     ROOT / "static" / "private" / "notes" / "algorithm-design" / "homework-10-solution.pdf",
 )
