@@ -14,3 +14,6 @@ resources:
 - group: 课程安排
   title: 项目指南（Project Guideline）
   file: files/notes/introduction-to-cs/project-guideline.pdf
+- group: 课程安排
+  title: 课程项目模板（Course Project Template）
+  file: files/notes/introduction-to-cs/course-project-template.pptx
