@@ -172,6 +172,7 @@ for n, src_name in (
     (9, "Homework9.pdf"),
     (10, "Homework10.pdf"),
     (11, "Homework11.pdf"),
+    (12, "Homework12.pdf"),
 ):
     add(
         AC / src_name,
@@ -201,7 +202,7 @@ add(
 )
 
 # 高微：周笔记 + 全部课堂记录
-for n in range(1, 15):
+for n in range(1, 16):
     add(
         THU / "高等微积分" / "Notes" / f"高等微积分1_第{n}周笔记.pdf",
         ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / f"note-week-{n}.pdf",
@@ -233,6 +234,7 @@ for month, day in (
     (12, 11),
     (12, 16),
     (12, 18),
+    (12, 23),
 ):
     add(
         THU / "高等微积分" / "Records" / f"2026年{month}月{day}日高微记录.pdf",
@@ -513,6 +515,10 @@ add(
     ROOT / "static" / "private" / "notes" / "algorithm-design" / "homework-11-solution.pdf",
 )
 add(
+    THU / "算法设计" / "Homework" / "Homework12" / "Homework_Algorithm_Design_12.pdf",
+    ROOT / "static" / "private" / "notes" / "algorithm-design" / "homework-12-solution.pdf",
+)
+add(
     THU / "算法设计" / "Homework" / "Homework9" / "Homework_Algorithm_Design_9.pdf",
     ROOT / "static" / "private" / "notes" / "algorithm-design" / "homework-9-solution.pdf",
 )
@@ -554,6 +560,10 @@ add(
 add(
     THU / "计算机入门" / "Intro2CS (Fall 2026) Project Guideline Updated.pdf",
     ROOT / "static" / "files" / "notes" / "introduction-to-cs" / "project-guideline.pdf",
+)
+add(
+    THU / "计算机入门" / "Week14" / "Course Project Template.pptx",
+    ROOT / "static" / "files" / "notes" / "introduction-to-cs" / "course-project-template.pptx",
 )
 
 # 计应数（2026 春）：整本课程笔记（放在 books 目录，属于参考资料）
