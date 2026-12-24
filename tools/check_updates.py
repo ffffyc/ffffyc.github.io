@@ -388,7 +388,7 @@ add(
 )
 
 # 计入门：课件与作业
-for week in (1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14):
+for week in (1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15):
     for src in sorted((THU / "计算机入门" / f"Week{week}").glob("week??-prof-*.pdf")):
         add(src, ROOT / "static" / "files" / "notes" / "introduction-to-cs" / f"slide-week-{week}.pdf")
 
@@ -410,6 +410,7 @@ for week, src, dst in (
     (12, "Intro2CS_HW11_Week12.pdf", "homework-11.pdf"),
     (13, "Intro2CS_HW_Week13.pdf", "homework-12.pdf"),
     (14, "Intro_to_CS_HW_Week_13.pdf", "homework-13.pdf"),
+    (15, "Intro2CS_HW_Week15.pdf", "homework-14.pdf"),
 ):
     add(CS / f"Week{week}" / src, ICS / dst)
 # 官方答案（公开）
@@ -420,6 +421,7 @@ for week, src, dst in (
     (5, "Intro2CS_HW4_Answer.pdf", "homework-4-answer.pdf"),
     (6, "Intro_to_CS_HW_5_Answer.pdf", "homework-5-answer.pdf"),
     (8, "Intro_to_CS_HW_7_Answer.pdf", "homework-7-answer.pdf"),
+    (9, "Intro2CS_HW8_Answer.pdf", "homework-8-answer.pdf"),
 ):
     add(CS / f"Week{week}" / src, ICS / dst)
 # 自己写的解答（加密）
@@ -562,7 +564,7 @@ add(
     ROOT / "static" / "files" / "notes" / "introduction-to-cs" / "project-guideline.pdf",
 )
 add(
-    THU / "计算机入门" / "Week14" / "Course Project Template.pptx",
+    THU / "计算机入门" / "Project" / "Course Project Template.pptx",
     ROOT / "static" / "files" / "notes" / "introduction-to-cs" / "course-project-template.pptx",
 )
 
