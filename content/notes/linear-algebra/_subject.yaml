@@ -39,3 +39,6 @@ resources:
 - group: 复习材料
   title: 期中复习讲义（YiChen Sun / Haokun Zhao）
   file: files/notes/linear-algebra/midterm-review.pdf
+- group: 复习材料
+  title: 课程总结（Summary）
+  file: files/notes/linear-algebra/summary.pdf
