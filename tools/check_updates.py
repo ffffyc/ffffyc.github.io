@@ -144,6 +144,14 @@ add(
     ROOT / "static" / "private" / "notes" / "linear-algebra" / "homework-12-solution.pdf",
 )
 add(
+    THU / "线性代数" / "Lecture 13" / "Linear_Algebra_Homework13.pdf",
+    ROOT / "static" / "files" / "notes" / "linear-algebra" / "homework-13.pdf",
+)
+add(
+    THU / "线性代数" / "Summary.pdf",
+    ROOT / "static" / "files" / "notes" / "linear-algebra" / "summary.pdf",
+)
+add(
     THU / "线性代数" / "Lecture 5" / "tutorial_session_3_supplementary.pdf",
     ROOT / "static" / "private" / "notes" / "linear-algebra" / "tutorial-3-solution.pdf",
 )
@@ -187,6 +195,10 @@ add(
 add(
     THU / "高等微积分" / "高等微积分1期末五套样卷.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "final-samples.pdf",
+)
+add(
+    THU / "高等微积分" / "高等微积分1期末五套样卷参考解答.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "final-samples-solution.pdf",
 )
 add(
     THU / "高等微积分" / "样卷参考解答合集.pdf",
@@ -235,6 +247,7 @@ for month, day in (
     (12, 16),
     (12, 18),
     (12, 23),
+    (12, 25),
 ):
     add(
         THU / "高等微积分" / "Records" / f"2026年{month}月{day}日高微记录.pdf",
@@ -289,6 +302,10 @@ add(
 add(
     THU / "高等微积分" / "习题课" / "高等微积分-第14周习题课.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-14-slides.pdf",
+)
+add(
+    THU / "高等微积分" / "习题课" / "高等微积分-第15周习题课.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-15-slides.pdf",
 )
 add(
     THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第二次习题课材料参考解答.pdf",
@@ -575,7 +592,7 @@ add(
 )
 
 # 目录扫描：最近几天改过、又不在上面的映射里的素材，说明是还没收录的新文件。
-IGNORED_NAMES = {"算法设计_期中笔记_A4.pdf", "cs_2024_lhz.pdf", "Final_Project_Proposal.pdf", "ComputationTypes_zh.pdf", "ExamComputationTypes_zh.pdf"}
+IGNORED_NAMES = {"算法设计_期中笔记_A4.pdf", "cs_2024_lhz.pdf", "Final_Project_Proposal.pdf", "ComputationTypes_zh.pdf", "ExamComputationTypes_zh.pdf", "Quadratic Form.pdf"}
 RECENT_DAYS = 3
 _cutoff = time.time() - RECENT_DAYS * 86400
 _known = {str(src) for src, _ in PAIRS}
