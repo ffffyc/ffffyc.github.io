@@ -112,6 +112,10 @@ add(
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "tutorial-8.pdf",
 )
 add(
+    THU / "线性代数" / "Lecture 12" / "12.18第十一次习题课讲义.pdf",
+    ROOT / "static" / "files" / "notes" / "linear-algebra" / "tutorial-11.pdf",
+)
+add(
     THU / "线性代数" / "Lecture 9" / "Linear_Algebra_Homework9.pdf",
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "homework-9.pdf",
 )
@@ -162,8 +166,8 @@ add(
 
 # 高微：作业题面（《高等微积分1》第N次作业，公开）与自己写的解答（HomeworkN，加密）
 AC = THU / "高等微积分" / "Homeworks"
-CN_NUM = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "十一", "十二"]
-for n in range(1, 13):
+CN_NUM = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "十一", "十二", "十三"]
+for n in range(1, 14):
     add(
         AC / f"《高等微积分1》第{CN_NUM[n - 1]}次作业.pdf",
         ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / f"homework-{n}.pdf",
@@ -592,7 +596,7 @@ add(
 )
 
 # 目录扫描：最近几天改过、又不在上面的映射里的素材，说明是还没收录的新文件。
-IGNORED_NAMES = {"算法设计_期中笔记_A4.pdf", "cs_2024_lhz.pdf", "Final_Project_Proposal.pdf", "ComputationTypes_zh.pdf", "ExamComputationTypes_zh.pdf", "Quadratic Form.pdf"}
+IGNORED_NAMES = {"算法设计_期中笔记_A4.pdf", "cs_2024_lhz.pdf", "Final_Project_Proposal.pdf", "ComputationTypes_zh.pdf", "ExamComputationTypes_zh.pdf", "Quadratic Form.pdf", "SSBP-Poster-v4 small content edits.pptx", "SSBP-Poster-v4.pdf", "SSBP-Poster-v4.pptx", "SSBP-Poster-v5.pdf", "~$SSBP-Poster-v4 small content edits.pptx"}
 RECENT_DAYS = 3
 _cutoff = time.time() - RECENT_DAYS * 86400
 _known = {str(src) for src, _ in PAIRS}
