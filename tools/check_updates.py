@@ -112,7 +112,7 @@ add(
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "tutorial-8.pdf",
 )
 add(
-    THU / "线性代数" / "Lecture 12" / "12.18第十一次习题课讲义.pdf",
+    THU / "线性代数" / "Lecture 12" / "12.18第十一次习题课材料.pdf",
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "tutorial-11.pdf",
 )
 add(
@@ -146,6 +146,10 @@ add(
 add(
     THU / "线性代数" / "Lecture 12" / "Homework_Linear_Algebra_12.pdf",
     ROOT / "static" / "private" / "notes" / "linear-algebra" / "homework-12-solution.pdf",
+)
+add(
+    THU / "线性代数" / "Lecture 13" / "Homework_Linear_Algebra_13.pdf",
+    ROOT / "static" / "private" / "notes" / "linear-algebra" / "homework-13-solution.pdf",
 )
 add(
     THU / "线性代数" / "Lecture 13" / "Linear_Algebra_Homework13.pdf",
@@ -459,6 +463,7 @@ for week, src, dst in (
     (11, "Homework_Intro2cs_10.pdf", "homework-10-solution.pdf"),
     (12, "Homework_Intro2cs_11.pdf", "homework-11-solution.pdf"),
     (13, "Homework_Intro2cs_12.pdf", "homework-12-solution.pdf"),
+    (14, "Homework_Intro2cs_13.pdf", "homework-13-solution.pdf"),
 ):
     add(CS / f"Week{week}" / src, ICS_PRIVATE / dst)
 
