@@ -372,6 +372,14 @@ add(
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-14-solution.pdf",
 )
 add(
+    THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第十次习题课材料参考解答.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-15-solution.pdf",
+)
+add(
+    THU / "高等微积分" / "习题课" / "《高等微积分》讲义.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-week-16.pdf",
+)
+add(
     THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第十次习题课材料.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-week-15.pdf",
 )
@@ -445,8 +453,10 @@ for week, src, dst in (
     (3, "intro2cs-hw3-sol.pdf", "homework-3-answer.pdf"),
     (5, "Intro2CS_HW4_Answer.pdf", "homework-4-answer.pdf"),
     (6, "Intro_to_CS_HW_5_Answer.pdf", "homework-5-answer.pdf"),
+    (7, "Intro_to_CS_HW_6_Answer.pdf", "homework-6-answer.pdf"),
     (8, "Intro_to_CS_HW_7_Answer.pdf", "homework-7-answer.pdf"),
     (9, "Intro2CS_HW8_Answer.pdf", "homework-8-answer.pdf"),
+    (11, "Intro_to_CS_HW_10_Answer.pdf", "homework-10-answer.pdf"),
 ):
     add(CS / f"Week{week}" / src, ICS / dst)
 # 自己写的解答（加密）
@@ -464,6 +474,7 @@ for week, src, dst in (
     (12, "Homework_Intro2cs_11.pdf", "homework-11-solution.pdf"),
     (13, "Homework_Intro2cs_12.pdf", "homework-12-solution.pdf"),
     (14, "Homework_Intro2cs_13.pdf", "homework-13-solution.pdf"),
+    (15, "Homework_Intro2cs_14.pdf", "homework-14-solution.pdf"),
 ):
     add(CS / f"Week{week}" / src, ICS_PRIVATE / dst)
 
