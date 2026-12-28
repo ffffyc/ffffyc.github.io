@@ -580,7 +580,7 @@ add(
     THU / "算法设计" / "Midterm_Exam_Questions_English.pdf",
     ROOT / "static" / "files" / "notes" / "algorithm-design" / "midterm-2026.pdf",
 )
-for year in (2023, 2024, 2025):
+for year in (2022, 2023, 2024, 2025):
     add(
         THU / "算法设计" / f"final{year}.pdf",
         ROOT / "static" / "files" / "notes" / "algorithm-design" / f"final-{year}.pdf",
