@@ -116,6 +116,10 @@ add(
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "tutorial-11.pdf",
 )
 add(
+    THU / "线性代数" / "Lecture 13" / "12.25习题课.pdf",
+    ROOT / "static" / "files" / "notes" / "linear-algebra" / "tutorial-12.pdf",
+)
+add(
     THU / "线性代数" / "Lecture 9" / "Linear_Algebra_Homework9.pdf",
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "homework-9.pdf",
 )
