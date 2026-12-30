@@ -224,9 +224,17 @@ add(
     THU / "高等微积分" / "2025年秋季《高等微积分1》期中参考解答.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "midterm-2025-a-solution.pdf",
 )
+add(
+    THU / "高等微积分" / "2025年秋季《高等微积分1》期末A卷.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "final-2025-a.pdf",
+)
+add(
+    THU / "高等微积分" / "2025年秋季《高等微积分1》期末参考解答.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "final-2025-a-solution.pdf",
+)
 
 # 高微：周笔记 + 全部课堂记录
-for n in range(1, 16):
+for n in range(1, 17):
     add(
         THU / "高等微积分" / "Notes" / f"高等微积分1_第{n}周笔记.pdf",
         ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / f"note-week-{n}.pdf",
@@ -260,6 +268,7 @@ for month, day in (
     (12, 18),
     (12, 23),
     (12, 25),
+    (12, 30),
 ):
     add(
         THU / "高等微积分" / "Records" / f"2026年{month}月{day}日高微记录.pdf",
@@ -548,6 +557,10 @@ add(
 add(
     THU / "算法设计" / "Homework" / "Homework12" / "hw12.pdf",
     ROOT / "static" / "files" / "notes" / "algorithm-design" / "homework-12.pdf",
+)
+add(
+    THU / "算法设计" / "Homework" / "Homework13" / "hw13.pdf",
+    ROOT / "static" / "files" / "notes" / "algorithm-design" / "homework-13.pdf",
 )
 add(
     THU / "算法设计" / "Homework" / "Homework10" / "Homework_Algorithm_Design_10.pdf",
