@@ -120,6 +120,14 @@ add(
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "tutorial-12.pdf",
 )
 add(
+    THU / "线性代数" / "Lecture 10" / "第九次习题课讲义.pdf",
+    ROOT / "static" / "files" / "notes" / "linear-algebra" / "tutorial-9.pdf",
+)
+add(
+    THU / "线性代数" / "Lecture 11" / "第十次习题课材料.pptx",
+    ROOT / "static" / "files" / "notes" / "linear-algebra" / "tutorial-10.pptx",
+)
+add(
     THU / "线性代数" / "Lecture 9" / "Linear_Algebra_Homework9.pdf",
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "homework-9.pdf",
 )
@@ -193,6 +201,7 @@ for n, src_name in (
     (10, "Homework10.pdf"),
     (11, "Homework11.pdf"),
     (12, "Homework12.pdf"),
+    (13, "Homework13.pdf"),
 ):
     add(
         AC / src_name,
@@ -327,6 +336,14 @@ add(
 add(
     THU / "高等微积分" / "习题课" / "高等微积分-第15周习题课.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-15-slides.pdf",
+)
+add(
+    THU / "高等微积分" / "习题课" / "高等微积分-第16周习题课.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-16-slides.pdf",
+)
+add(
+    THU / "高等微积分" / "习题课" / "Week 16-Recitation-ODE.pdf",
+    ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-16-ode.pdf",
 )
 add(
     THU / "高等微积分" / "习题课" / "2026年秋季《高等微积分1》第二次习题课材料参考解答.pdf",
