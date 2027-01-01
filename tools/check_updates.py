@@ -342,7 +342,7 @@ add(
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-16-slides.pdf",
 )
 add(
-    THU / "高等微积分" / "习题课" / "Week 16-Recitation-ODE.pdf",
+    THU / "高等微积分" / "习题课" / "高等微积分-第16周习题课-ODE.pdf",
     ROOT / "static" / "files" / "notes" / "advanced-calculus-1" / "tutorial-16-ode.pdf",
 )
 add(
@@ -605,6 +605,10 @@ for year in (2023, 2024, 2025):
 add(
     THU / "算法设计" / "midterm-review.pdf",
     ROOT / "static" / "files" / "notes" / "algorithm-design" / "midterm-review.pdf",
+)
+add(
+    THU / "算法设计" / "algorithms-final-review.pdf",
+    ROOT / "static" / "files" / "notes" / "algorithm-design" / "final-review.pdf",
 )
 add(
     THU / "算法设计" / "算法设计_简明题面与答案.pdf",
