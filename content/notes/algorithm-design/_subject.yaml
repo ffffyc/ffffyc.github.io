@@ -43,4 +43,7 @@ resources:
 - group: 复习材料
   title: 期中复习讲义（Hengxi Liu）
   file: files/notes/algorithm-design/midterm-review.pdf
+- group: 复习材料
+  title: 期末复习讲义（critno）
+  file: files/notes/algorithm-design/final-review.pdf
 show_text: false
