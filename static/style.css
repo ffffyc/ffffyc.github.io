@@ -632,6 +632,17 @@ mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
 
 .back a:hover, .post-back a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 
+/* 同页附加文件的小标题 */
+.file-sub {
+  margin: 2.8rem 0 1rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--line);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  color: var(--ink);
+}
+
 .empty { padding: 2rem 0; font-size: .92rem; color: var(--ink-3); }
 
 /* 栏目与分页 */

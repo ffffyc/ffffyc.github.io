@@ -16,7 +16,22 @@
   <p class="post-back">
     <a href="{{ item.pdf_href }}" target="_blank" rel="noopener">在新标签页打开</a>
     <a href="{{ item.pdf_href }}" download>下载 PDF</a>
+    {% if not item.extra_pdfs %}<a href="{{ base }}notes/{{ subject.slug }}/">返回{{ subject.name }}</a>{% endif %}
+  </p>
+
+  {% for e in item.extra_pdfs %}
+  {% if e.title %}<h2 class="file-sub">{{ e.title }}</h2>{% endif %}
+  <iframe class="pdf-frame" src="{{ e.pdf_href }}#zoom={{ item.pdf_zoom }}" title="{{ e.title or item.title }}"></iframe>
+  <p class="post-back">
+    <a href="{{ e.pdf_href }}" target="_blank" rel="noopener">在新标签页打开</a>
+    <a href="{{ e.pdf_href }}" download>下载 PDF</a>
+  </p>
+  {% endfor %}
+
+  {% if item.extra_pdfs %}
+  <p class="post-back">
     <a href="{{ base }}notes/{{ subject.slug }}/">返回{{ subject.name }}</a>
   </p>
+  {% endif %}
 </article>
 {% endblock %}

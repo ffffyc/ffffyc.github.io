@@ -410,6 +410,23 @@ def collect_subjects(md: MarkdownIt, cfg: dict) -> list[dict]:
                 href = f"{cfg['base']}notes/{folder.name}/{slug}/"
             else:
                 href = ""
+            extra_pdfs = []
+            for extra in imeta.get("pdfs") or []:
+                if isinstance(extra, str):
+                    ep, et = extra, ""
+                else:
+                    ep, et = extra.get("pdf") or extra.get("file") or "", extra.get("title", "")
+                ep = str(ep)
+                if ep:
+                    extra_pdfs.append(
+                        {
+                            "pdf": ep,
+                            "title": et,
+                            "pdf_href": cfg["base"] + ep,
+                            "file_name": Path(ep).name,
+                            "size_text": _size_text(ep),
+                        }
+                    )
             items.append(
                 {
                     "slug": slug,
@@ -428,6 +445,7 @@ def collect_subjects(md: MarkdownIt, cfg: dict) -> list[dict]:
                     "kind_label": cfg["kinds"].get(kind, cfg["kinds"].get("other", "其他")),
                     "pdf": pdf,
                     "pdf_href": (cfg["base"] + pdf) if pdf else "",
+                    "extra_pdfs": extra_pdfs,
                     "file_name": Path(pdf).name if pdf else "",
                     "size_text": _size_text(pdf),
                     "pdf_zoom": _pdf_zoom(pdf),
