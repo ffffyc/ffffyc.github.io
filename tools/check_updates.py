@@ -172,6 +172,10 @@ add(
     ROOT / "static" / "files" / "notes" / "linear-algebra" / "summary.pdf",
 )
 add(
+    THU / "线性代数" / "LinearAlgebraReview.pdf",
+    ROOT / "static" / "files" / "notes" / "linear-algebra" / "final-review.pdf",
+)
+add(
     THU / "线性代数" / "Lecture 5" / "tutorial_session_3_supplementary.pdf",
     ROOT / "static" / "private" / "notes" / "linear-algebra" / "tutorial-3-solution.pdf",
 )
