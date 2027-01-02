@@ -42,3 +42,6 @@ resources:
 - group: 复习材料
   title: 课程总结（Summary）
   file: files/notes/linear-algebra/summary.pdf
+- group: 复习材料
+  title: 期末复习讲义（Honghua Chen）
+  file: files/notes/linear-algebra/final-review.pdf
